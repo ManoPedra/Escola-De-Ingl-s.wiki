@@ -1,4 +1,4 @@
-# //Olá, esse é um site sobre uma escola fictícia de inglês que totalmente não existe
+# //Olá , hoje é dia 24/06/2025
 ***
 eu vô colocar um RoadMap aqui e talvez uma lista de afazeres pra ver o que falta pra adicionar
 por hora eu acho que tá faltando:
